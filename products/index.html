@@ -29,8 +29,12 @@
 			<img src="/images/dontGiveForkIcon.png" width="64px" height="64px" />
 			<h2>I don't give a fork</h2>
 			<label>Ein Spiel über Gabeln und Mikrowellen.</label>
-			<a class="prominent-button expanded-element">Noch in Entwicklung</a>
+			<a class="prominent-button expanded-element" commandfor="forkGameAlert" command="show-modal">Noch in Entwicklung</a>
 		</div>
+		<dialog id="forkGameAlert">
+			<p>Dieses Spiel ist noch in der Entwicklung</p>
+			<button commandfor="forkGameAlert" command="close" class="prominent-button">Schließen</button>
+		</dialog>
 	</div>
 	<hr width="100%">
 	</hr>
